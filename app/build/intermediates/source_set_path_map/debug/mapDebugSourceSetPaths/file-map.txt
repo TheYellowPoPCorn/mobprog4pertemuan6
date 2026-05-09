@@ -1,0 +1,34 @@
+com.example.myflappybird.app-coordinatorlayout-1.1.0-0 C:\Users\Raka Pratama\.gradle\caches\9.4.1\transforms\02f7095bc240fe9d3952d650492941c7\transformed\coordinatorlayout-1.1.0\res
+com.example.myflappybird.app-material-1.12.0-1 C:\Users\Raka Pratama\.gradle\caches\9.4.1\transforms\0cae49855c8694fdeaf261dbbbefea12\transformed\material-1.12.0\res
+com.example.myflappybird.app-constraintlayout-2.2.0-2 C:\Users\Raka Pratama\.gradle\caches\9.4.1\transforms\2722faa54d7e979c2a368056e3f6a91a\transformed\constraintlayout-2.2.0\res
+com.example.myflappybird.app-jetified-startup-runtime-1.1.1-3 C:\Users\Raka Pratama\.gradle\caches\9.4.1\transforms\28660b9bc91a69f8bce5791f12851732\transformed\jetified-startup-runtime-1.1.1\res
+com.example.myflappybird.app-lifecycle-livedata-2.6.2-4 C:\Users\Raka Pratama\.gradle\caches\9.4.1\transforms\298d3f8784e798ad0241bb081558da8a\transformed\lifecycle-livedata-2.6.2\res
+com.example.myflappybird.app-lifecycle-runtime-2.6.2-5 C:\Users\Raka Pratama\.gradle\caches\9.4.1\transforms\2cec10c8f7c077015f0d3b72b1afad4d\transformed\lifecycle-runtime-2.6.2\res
+com.example.myflappybird.app-jetified-profileinstaller-1.4.0-6 C:\Users\Raka Pratama\.gradle\caches\9.4.1\transforms\44ab564ffce011f5123f4a1073543895\transformed\jetified-profileinstaller-1.4.0\res
+com.example.myflappybird.app-appcompat-1.7.0-7 C:\Users\Raka Pratama\.gradle\caches\9.4.1\transforms\49e6d64f6333d7705c28416b6a70fdea\transformed\appcompat-1.7.0\res
+com.example.myflappybird.app-transition-1.5.0-8 C:\Users\Raka Pratama\.gradle\caches\9.4.1\transforms\5424163f6ea2cfafb7f025c3fa67b17c\transformed\transition-1.5.0\res
+com.example.myflappybird.app-cardview-1.0.0-9 C:\Users\Raka Pratama\.gradle\caches\9.4.1\transforms\5a8a9ab91c4db680f388866ddd5dc2be\transformed\cardview-1.0.0\res
+com.example.myflappybird.app-fragment-1.5.4-10 C:\Users\Raka Pratama\.gradle\caches\9.4.1\transforms\5ad1ef47e70a20e291a289e8641ef75b\transformed\fragment-1.5.4\res
+com.example.myflappybird.app-jetified-core-ktx-1.13.0-11 C:\Users\Raka Pratama\.gradle\caches\9.4.1\transforms\5edcbedb4234b524c0b5c93a2269ced4\transformed\jetified-core-ktx-1.13.0\res
+com.example.myflappybird.app-recyclerview-1.1.0-12 C:\Users\Raka Pratama\.gradle\caches\9.4.1\transforms\9bda65ba0b4e92d34962dcde4656c739\transformed\recyclerview-1.1.0\res
+com.example.myflappybird.app-core-runtime-2.2.0-13 C:\Users\Raka Pratama\.gradle\caches\9.4.1\transforms\a4413989c08d4235568a012ea0a2b945\transformed\core-runtime-2.2.0\res
+com.example.myflappybird.app-drawerlayout-1.1.1-14 C:\Users\Raka Pratama\.gradle\caches\9.4.1\transforms\b0544bb6a659dd49fe81e73af57e1a39\transformed\drawerlayout-1.1.1\res
+com.example.myflappybird.app-lifecycle-livedata-core-2.6.2-15 C:\Users\Raka Pratama\.gradle\caches\9.4.1\transforms\b54dbe42e86b423f31cea8e17c112402\transformed\lifecycle-livedata-core-2.6.2\res
+com.example.myflappybird.app-jetified-activity-1.9.3-16 C:\Users\Raka Pratama\.gradle\caches\9.4.1\transforms\b5b20802e558927c8dab50795f8dabaf\transformed\jetified-activity-1.9.3\res
+com.example.myflappybird.app-jetified-appcompat-resources-1.7.0-17 C:\Users\Raka Pratama\.gradle\caches\9.4.1\transforms\b5df4c84ddc7e682feeb35589cbf6f45\transformed\jetified-appcompat-resources-1.7.0\res
+com.example.myflappybird.app-jetified-viewpager2-1.0.0-18 C:\Users\Raka Pratama\.gradle\caches\9.4.1\transforms\b5fe0db58976c08ceb93ab5bf62ca283\transformed\jetified-viewpager2-1.0.0\res
+com.example.myflappybird.app-core-1.13.0-19 C:\Users\Raka Pratama\.gradle\caches\9.4.1\transforms\b9b36f329517199bec6b984dd29ba480\transformed\core-1.13.0\res
+com.example.myflappybird.app-jetified-savedstate-1.2.1-20 C:\Users\Raka Pratama\.gradle\caches\9.4.1\transforms\b9cf1132c6137d11b5dbf1e14120d46a\transformed\jetified-savedstate-1.2.1\res
+com.example.myflappybird.app-jetified-emoji2-views-helper-1.3.0-21 C:\Users\Raka Pratama\.gradle\caches\9.4.1\transforms\bb9d4033829a7bc2289b428406d1e136\transformed\jetified-emoji2-views-helper-1.3.0\res
+com.example.myflappybird.app-lifecycle-viewmodel-2.6.2-22 C:\Users\Raka Pratama\.gradle\caches\9.4.1\transforms\c6dd9339918bca93d23b3d294152876d\transformed\lifecycle-viewmodel-2.6.2\res
+com.example.myflappybird.app-jetified-annotation-experimental-1.4.0-23 C:\Users\Raka Pratama\.gradle\caches\9.4.1\transforms\c89d8584db2845cd1b0057dfdde8d812\transformed\jetified-annotation-experimental-1.4.0\res
+com.example.myflappybird.app-jetified-lifecycle-viewmodel-savedstate-2.6.2-24 C:\Users\Raka Pratama\.gradle\caches\9.4.1\transforms\d3037d2327a63c5acc67877854fd33fc\transformed\jetified-lifecycle-viewmodel-savedstate-2.6.2\res
+com.example.myflappybird.app-jetified-emoji2-1.3.0-25 C:\Users\Raka Pratama\.gradle\caches\9.4.1\transforms\d6e229aaaf6eeee28763a4d69bf6ff4c\transformed\jetified-emoji2-1.3.0\res
+com.example.myflappybird.app-jetified-lifecycle-process-2.6.2-26 C:\Users\Raka Pratama\.gradle\caches\9.4.1\transforms\f91d23a76470b11be7a7d8654e505e51\transformed\jetified-lifecycle-process-2.6.2\res
+com.example.myflappybird.app-pngs-27 C:\Users\Raka Pratama\Documents\Tugas Mobile Programming\Pertemuan 6\app\build\generated\res\pngs\debug
+com.example.myflappybird.app-resValues-28 C:\Users\Raka Pratama\Documents\Tugas Mobile Programming\Pertemuan 6\app\build\generated\res\resValues\debug
+com.example.myflappybird.app-packageDebugResources-29 C:\Users\Raka Pratama\Documents\Tugas Mobile Programming\Pertemuan 6\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.example.myflappybird.app-packageDebugResources-30 C:\Users\Raka Pratama\Documents\Tugas Mobile Programming\Pertemuan 6\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.example.myflappybird.app-debug-31 C:\Users\Raka Pratama\Documents\Tugas Mobile Programming\Pertemuan 6\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.example.myflappybird.app-debug-32 C:\Users\Raka Pratama\Documents\Tugas Mobile Programming\Pertemuan 6\app\src\debug\res
+com.example.myflappybird.app-main-33 C:\Users\Raka Pratama\Documents\Tugas Mobile Programming\Pertemuan 6\app\src\main\res

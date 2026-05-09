@@ -1,0 +1,78 @@
+[
+    {
+        "merged": "com.example.myflappybird.app-debug-31:/raw_bgm.wav.flat",
+        "source": "com.example.myflappybird.app-main-33:/raw/bgm.wav"
+    },
+    {
+        "merged": "com.example.myflappybird.app-debug-31:/raw_wing.wav.flat",
+        "source": "com.example.myflappybird.app-main-33:/raw/wing.wav"
+    },
+    {
+        "merged": "com.example.myflappybird.app-debug-31:/drawable_redbirddownflap.png.flat",
+        "source": "com.example.myflappybird.app-main-33:/drawable/redbirddownflap.png"
+    },
+    {
+        "merged": "com.example.myflappybird.app-debug-31:/drawable_gameover.png.flat",
+        "source": "com.example.myflappybird.app-main-33:/drawable/gameover.png"
+    },
+    {
+        "merged": "com.example.myflappybird.app-debug-31:/layout_activity_main.xml.flat",
+        "source": "com.example.myflappybird.app-main-33:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.myflappybird.app-debug-31:/drawable_pipegreentop.png.flat",
+        "source": "com.example.myflappybird.app-main-33:/drawable/pipegreentop.png"
+    },
+    {
+        "merged": "com.example.myflappybird.app-debug-31:/raw_hit.wav.flat",
+        "source": "com.example.myflappybird.app-main-33:/raw/hit.wav"
+    },
+    {
+        "merged": "com.example.myflappybird.app-debug-31:/drawable_redbirdupflap.png.flat",
+        "source": "com.example.myflappybird.app-main-33:/drawable/redbirdupflap.png"
+    },
+    {
+        "merged": "com.example.myflappybird.app-debug-31:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.example.myflappybird.app-main-33:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.example.myflappybird.app-debug-31:/raw_die2.wav.flat",
+        "source": "com.example.myflappybird.app-main-33:/raw/die2.wav"
+    },
+    {
+        "merged": "com.example.myflappybird.app-debug-31:/xml_data_extraction_rules.xml.flat",
+        "source": "com.example.myflappybird.app-main-33:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.example.myflappybird.app-debug-31:/drawable_message.png.flat",
+        "source": "com.example.myflappybird.app-main-33:/drawable/message.png"
+    },
+    {
+        "merged": "com.example.myflappybird.app-debug-31:/drawable_backgroundday.png.flat",
+        "source": "com.example.myflappybird.app-main-33:/drawable/backgroundday.png"
+    },
+    {
+        "merged": "com.example.myflappybird.app-debug-31:/drawable_pipegreenbottom.png.flat",
+        "source": "com.example.myflappybird.app-main-33:/drawable/pipegreenbottom.png"
+    },
+    {
+        "merged": "com.example.myflappybird.app-debug-31:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.example.myflappybird.app-main-33:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.example.myflappybird.app-debug-31:/xml_backup_rules.xml.flat",
+        "source": "com.example.myflappybird.app-main-33:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.example.myflappybird.app-debug-31:/raw_point.wav.flat",
+        "source": "com.example.myflappybird.app-main-33:/raw/point.wav"
+    },
+    {
+        "merged": "com.example.myflappybird.app-debug-31:/drawable_base.png.flat",
+        "source": "com.example.myflappybird.app-main-33:/drawable/base.png"
+    },
+    {
+        "merged": "com.example.myflappybird.app-debug-31:/drawable_redbirdmidflap.png.flat",
+        "source": "com.example.myflappybird.app-main-33:/drawable/redbirdmidflap.png"
+    }
+]

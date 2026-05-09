@@ -1,0 +1,32 @@
+R_DEF: Internal format may change without notice
+local
+color black
+color white
+drawable backgroundday
+drawable base
+drawable gameover
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+drawable message
+drawable pipegreenbottom
+drawable pipegreentop
+drawable redbirddownflap
+drawable redbirdmidflap
+drawable redbirdupflap
+id btnRestart
+id btnStart
+id gameOverLayout
+id gameView
+id imgGameOver
+id main
+layout activity_main
+raw bgm
+raw die2
+raw hit
+raw point
+raw wing
+string app_name
+style Base.Theme.MyFlappyBird
+style Theme.MyFlappyBird
+xml backup_rules
+xml data_extraction_rules
